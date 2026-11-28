@@ -1,0 +1,61 @@
+id,file,location,time,note
+img_01,2026_11_28_07_32_IMG_3916.HEIC,cong_a,ngay,goc chinh
+img_02,2026_11_28_07_31_IMG_3915.HEIC,cong_a,ngay,lech phai
+img_03,2026_11_28_07_34_IMG_3920.JPG,cong_a,ngay,lech trai
+img_04,uit_night_A.jpg,cong_a,toi,doi anh sang
+img_05,2026_11_28_07_33_IMG_3919.HEIC,cong_a,ngay,co nguoi/bi che
+img_06,2026_11_28_07_52_IMG_3938.HEIC,cong_b,ngay,goc chinh
+img_07,2026_11_28_07_52_IMG_3937.HEIC,cong_b,ngay,lech goc
+img_08,2026_11_28_07_52_IMG_3939.HEIC,cong_b,ngay,lech goc
+img_09,uit_night_congB.jpg,cong_b,toi,doi anh sang
+img_10,2026_11_28_07_52_IMG_3940.HEIC,cong_b,ngay,co nguoi/bi che
+img_11,2026_11_28_15_14_IMG_3982.HEIC,nha_xe,ngay,goc chinh
+img_12,2026_11_28_15_14_IMG_3983.HEIC,nha_xe,ngay,lech goc
+img_13,2026_11_28_15_14_IMG_3984.HEIC,nha_xe,ngay,gan/xa
+img_14,uit_night_nhaxe.jpg,nha_xe,toi,doi anh sang
+img_15,2026_11_28_15_15_IMG_3989.HEIC,nha_xe,ngay,co nguoi/bi che
+img_16,2026_11_28_09_49_IMG_3969.HEIC,thu_vien,ngay,goc chinh
+img_17,2026_11_28_09_49_IMG_3971.HEIC,thu_vien,ngay,lech goc
+img_18,2026_11_28_09_50_IMG_3973.HEIC,thu_vien,ngay,gan/xa
+img_19,2026_11_28_09_50_IMG_3974.HEIC,thu_vien,ngay,khac vi tri
+img_20,2026_11_28_09_50_IMG_3975.HEIC,thu_vien,ngay,co nguoi/bi che
+img_21,2026_11_28_09_30_IMG_3952.HEIC,phong_lab,ngay,goc chinh
+img_22,2026_11_28_09_30_IMG_3953.HEIC,phong_lab,ngay,lech goc
+img_23,2026_11_28_09_30_IMG_3955.HEIC,phong_lab,ngay,gan/xa
+img_24,2026_11_28_09_31_IMG_3958.HEIC,phong_lab,toi,doi anh sang
+img_25,2026_11_28_09_30_IMG_3957.HEIC,phong_lab,ngay,co nguoi/bi che
+img_26,2026_11_28_07_56_IMG_3942.HEIC,san_bong_ro,ngay,goc chinh
+img_27,2026_11_28_07_57_IMG_3944.HEIC,san_bong_ro,ngay,lech goc
+img_28,2026_11_28_07_57_IMG_3945.HEIC,san_bong_ro,ngay,gan/xa
+img_29,uit_night_sanbongro.jpg,san_bong_ro,toi,doi anh sang
+img_30,2026_11_28_07_58_IMG_3947.HEIC,san_bong_ro,ngay,co nguoi/bi che
+img_31,2026_11_28_09_37_IMG_3963.HEIC,phong_hoc_b,ngay,goc chinh
+img_32,2026_11_28_09_36_IMG_3961.HEIC,phong_hoc_b,ngay,lech goc
+img_33,2026_11_28_09_36_IMG_3962.HEIC,phong_hoc_b,ngay,gan/xa
+img_34,2026_11_28_09_40_IMG_3968.HEIC,phong_hoc_b,toi,doi anh sang
+img_35,2026_11_28_08_01_IMG_3948.HEIC,phong_hoc_b,ngay,co nguoi/bi che
+img_36,2026_11_28_12_01_IMG_3991.JPG,hanh_lang_e,ngay,goc chinh
+img_37,2026_11_28_12_01_IMG_3995.JPG,hanh_lang_e,ngay,lech goc
+img_38,2026_11_28_12_01_IMG_3998.JPG,hanh_lang_e,ngay,gan/xa
+img_39,2026_11_28_12_01_IMG_3993.JPG,hanh_lang_e,toi,doi anh sang
+img_40,2026_11_28_12_01_IMG_4001.JPG,hanh_lang_e,ngay,co nguoi/bi che
+img_41,2026_11_28_07_41_IMG_3924.HEIC,bang_thanh_tich_a,ngay,goc chinh
+img_42,2026_11_28_07_41_IMG_3925.HEIC,bang_thanh_tich_a,ngay,lech goc
+img_43,2026_11_28_07_43_IMG_3928.HEIC,bang_thanh_tich_a,ngay,gan/xa
+img_44,uit_night_trungbay.jpg,bang_thanh_tich_a,toi,doi anh sang
+img_45,2026_11_28_07_41_IMG_3926.HEIC,bang_thanh_tich_a,ngay,co nguoi/bi che
+img_46,2026_11_28_07_45_IMG_3930.HEIC,khu_nghi_ngoi,ngay,goc chinh
+img_47,2026_11_28_07_46_IMG_3932.HEIC,khu_nghi_ngoi,ngay,lech goc
+img_48,2026_11_28_07_46_IMG_3933.HEIC,khu_nghi_ngoi,ngay,gan/xa
+img_49,uit_night_vuon.jpg,khu_nghi_ngoi,toi,doi anh sang
+img_50,2026_11_28_07_48_IMG_3934.HEIC,khu_nghi_ngoi,ngay,co nguoi/bi che
+q_01,2026_11_28_07_39_IMG_3923.HEIC,cong_a,,anh truy van
+q_02,2026_11_28_07_53_IMG_3941.HEIC,cong_b,,anh truy van
+q_03,2026_11_28_07_27_IMG_3914.HEIC,nha_xe,,anh truy van
+q_04,2026_11_28_09_49_IMG_3970.HEIC,thu_vien,,anh truy van
+q_05,2026_11_28_09_30_IMG_3956.HEIC,phong_lab,,anh truy van
+q_06,2026_11_28_07_57_IMG_3946.HEIC,san_bong_ro,,anh truy van
+q_07,2026_11_28_09_38_IMG_3964.HEIC,phong_hoc_b,,anh truy van
+q_08,2026_11_28_12_02_IMG_4002.JPG,hanh_lang_e,,anh truy van
+q_09,2026_11_28_07_42_IMG_3927.HEIC,bang_thanh_tich_a,,anh truy van
+q_10,2026_11_28_07_48_IMG_3935.HEIC,khu_nghi_ngoi,,anh truy van

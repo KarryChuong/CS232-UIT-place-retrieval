@@ -16,7 +16,7 @@ SKIP_FILES = {".gitkeep", ".DS_Store"}
 def main() -> None:
     if not (ROOT / "results" / "summary.md").exists():
         print("[cảnh báo] Chưa có results/summary.md — nhớ chạy run_eval.py trước khi nộp.")
-    out = ROOT / "dist" / f"CS232_{ROOT.name}.zip"
+    out = ROOT / "dist" / f"{ROOT.name}.zip"
     out.parent.mkdir(exist_ok=True)
     n = 0
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:

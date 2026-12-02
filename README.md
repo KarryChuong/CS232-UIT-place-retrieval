@@ -64,14 +64,14 @@ python app.py            # máy cá nhân: http://127.0.0.1:7860
 python app.py --share    # Colab/Kaggle: in ra link public
 
 # 4. Đóng gói bài nộp
-python make_submission.py   # -> dist/CS232_uit-place-retrieval.zip
+python make_submission.py   # -> dist/CS232-UIT-place-retrieval.zip
 ```
 
 ### Trên Google Colab
 
 ```python
 !git clone https://github.com/KarryChuong/CS232-UIT-place-retrieval
-%cd uit-place-retrieval
+%cd CS232-UIT-place-retrieval
 !pip install -q -r requirements.txt
 !python run_eval.py
 !python app.py --share
@@ -113,6 +113,18 @@ của cảnh — mặt sân xanh, vạch kẻ, cột rổ, hàng cây — thay v
 *Quan sát thêm:* ở q_02 (Cổng B), cả hai phương pháp đều nhầm ảnh Cổng A chụp ban đêm (img_04)
 thành ảnh đúng — ban đêm hai cổng chỉ còn bố cục giống nhau, điều kiện ánh sáng lấn át đặc trưng
 riêng của địa điểm.
+
+## Kết luận
+
+- DINOv2 ổn định hơn hẳn: 46/50 ảnh đúng trong top-5, so với 18/50 của SIFT (Hit@5 chỉ chênh
+  1 truy vấn vì mỗi truy vấn có tới 5 ảnh đúng nên chỉ số này dễ đạt tối đa).
+- SIFT chỉ mạnh khi cảnh có chi tiết riêng (chữ, logo) và góc chụp gần giống nhau (q_09, q_07:
+  hàng chục đến hàng trăm inliers). Gặp mặt phẳng trơn, tán lá hoặc góc chụp khác nhiều thì
+  điểm rơi về mức nhiễu 8–23 inliers và thứ hạng gần như ngẫu nhiên.
+- Giả thuyết ban đầu "SIFT bền với đổi ánh sáng" không đúng với ảnh đêm thật: ảnh chụp đêm chỉ
+  đạt 10–22 inliers, vì chụp đêm không chỉ tối hơn mà còn đổi nguồn sáng, bóng đổ và nhiễu.
+- Kết quả SIFT có thể đổi chỗ vài ảnh cùng ~9–10 inliers khi chạy trên máy hoặc phiên bản OpenCV
+  khác; Hit@5 và số ảnh đúng không đổi.
 
 ## Cấu trúc
 

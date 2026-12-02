@@ -85,20 +85,39 @@ Sau khi chạy `run_eval.py`, thư mục `results/` có:
 - `sift_top5.csv`, `dinov2_top5.csv` — top-5 kèm điểm số
 - `figures/q_XX.jpg` — ảnh truy vấn + top-5 của hai phương pháp (viền xanh = đúng, đỏ = sai)
 
-| Phương pháp | Hit@5 |
-|---|---|
-| SIFT + RANSAC | …/10 |
-| DINOv2 | …/10 |
+| Phương pháp | Hit@5 | Ảnh đúng trong top-5 |
+|---|---|---|
+| SIFT + RANSAC | 9/10 | 18/50 (36%) |
+| DINOv2 | 10/10 | 46/50 (92%) |
 
 ## Nhận xét một trường hợp hệ thống xử lý chưa tốt
 
-*truy vấn nào, phương pháp nào sai, sai thành ảnh nào, vì sao —
-xem hình trong `results/figures/`.)*
+**Truy vấn q_06 — Sân bóng rổ: SIFT 0/5 (trượt Hit@5), DINOv2 5/5.**
+
+Top-5 của SIFT toàn ảnh sai: 3 ảnh hành lang tòa E (img_36, img_38, img_39), 1 phòng lab (img_25),
+1 phòng học (img_32), mỗi ảnh chỉ 9–10 inliers. Mức này nằm trong "mức nhiễu" 8–23 inliers mà cả
+các cặp ảnh không liên quan cũng đạt được (vài cặp khớp sai vẫn lọt qua RANSAC), trong khi khi hai
+ảnh thật sự cùng chỗ thì số inliers thường lên hàng trăm (vd q_09: 195). Nghĩa là SIFT **không tìm
+được ảnh nào khớp thật**, thứ tự top-5 gần như ngẫu nhiên. Nguyên nhân:
+
+- Mặt sân là mảng sơn xanh/cam trơn, gần như không có keypoint.
+- Keypoint chủ yếu nằm ở tán lá cây — hình dạng lặp lại và thay đổi theo gió, ánh sáng nên khó khớp
+  ổn định giữa hai lần chụp.
+- Ảnh truy vấn chụp từ góc khác các ảnh trong tập.
+- Các ảnh sai đều có nhiều hoa văn lặp (gạch lát caro, dãy đèn trần) nên sinh nhiều cặp khớp ngẫu
+  nhiên và hay lọt vào top-5 của các truy vấn khác.
+
+DINOv2 vẫn đúng cả 5 (cosine 0.65–0.83, kể cả ảnh sân ban đêm img_29) vì nó nhận ra bố cục chung
+của cảnh — mặt sân xanh, vạch kẻ, cột rổ, hàng cây — thay vì cần từng điểm chi tiết khớp chính xác.
+
+*Quan sát thêm:* ở q_02 (Cổng B), cả hai phương pháp đều nhầm ảnh Cổng A chụp ban đêm (img_04)
+thành ảnh đúng — ban đêm hai cổng chỉ còn bố cục giống nhau, điều kiện ánh sáng lấn át đặc trưng
+riêng của địa điểm.
 
 ## Cấu trúc
 
 ```
-uit-place-retrieval/
+CS232-UIT-place-retrieval/
 ├── prepare_data.py      # bước 1: xử lý ảnh + tạo ground truth
 ├── run_eval.py          # bước 2: chạy 2 phương pháp, Hit@5, hình minh họa
 ├── app.py               # bước 3: demo Gradio
@@ -120,5 +139,7 @@ uit-place-retrieval/
 │   ├── raw/             # ảnh gốc (không đưa lên git)
 │   ├── gallery/         # img_01.jpg … img_50.jpg
 │   └── queries/         # q_01.jpg … q_10.jpg
-└── results/
+├── results/
+├── README.md
+└── requirements.txt
 ```

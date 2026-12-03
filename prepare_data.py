@@ -58,6 +58,8 @@ def process_images(df, overwrite: bool) -> int:
     n_err = 0
     for row in df.itertuples():
         dst = image_path(row.id)
+        if dst.exists() and not overwrite:
+            continue
         if not row.file:
             # Cho phép tự đặt tên sẵn ảnh trong gallery/ hoặc queries/
             if not dst.exists():
@@ -68,8 +70,6 @@ def process_images(df, overwrite: bool) -> int:
         if not src.exists():
             print(f"[lỗi] {row.id}: không thấy ảnh gốc data/raw/{row.file}")
             n_err += 1
-            continue
-        if dst.exists() and not overwrite:
             continue
         dst.parent.mkdir(parents=True, exist_ok=True)
         img = resize_max_side(load_rgb(src), C.STORE_MAX_SIDE)

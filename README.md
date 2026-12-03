@@ -97,7 +97,7 @@ Sau khi chạy `run_eval.py`, thư mục `results/` có:
 Top-5 của SIFT toàn ảnh sai: 3 ảnh hành lang tòa E (img_36, img_38, img_39), 1 phòng lab (img_25),
 1 phòng học (img_32), mỗi ảnh chỉ 9–10 inliers. Mức này nằm trong "mức nhiễu" 8–23 inliers mà cả
 các cặp ảnh không liên quan cũng đạt được (vài cặp khớp sai vẫn lọt qua RANSAC), trong khi khi hai
-ảnh thật sự cùng chỗ thì số inliers thường lên hàng trăm (vd q_09: 195). Nghĩa là SIFT **không tìm
+ảnh thật sự cùng chỗ thì số inliers thường lên hàng trăm (vd q_09 với img_41: 146; q_07 với img_33: 130). Nghĩa là SIFT **không tìm
 được ảnh nào khớp thật**, thứ tự top-5 gần như ngẫu nhiên. Nguyên nhân:
 
 - Mặt sân là mảng sơn xanh/cam trơn, gần như không có keypoint.

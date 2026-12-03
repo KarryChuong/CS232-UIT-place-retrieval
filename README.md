@@ -42,9 +42,9 @@ Một người chụp một góc bất kỳ trong trường và muốn biết đ
 Chi tiết từng bước nằm trong docstring của `retrieval/methods/sift_matcher.py` và
 `retrieval/methods/dinov2_embedder.py`.
 
-> Repo đã có sẵn ảnh đã xử lý, `ground_truth.csv` và kết quả — có thể bỏ qua bước 1 và chạy thẳng `run_eval.py` / `app.py`.
-
 ## Cách chạy
+
+> Repo đã có sẵn ảnh đã xử lý, `ground_truth.csv` và kết quả — có thể bỏ qua bước 1 và chạy thẳng `run_eval.py` / `app.py`.
 
 Chạy các lệnh từ thư mục gốc của repo.
 
